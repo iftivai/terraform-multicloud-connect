@@ -1,0 +1,5 @@
+gcp_project           = "my-gcp-project"
+azure_subscription_id = "00000000-0000-0000-0000-000000000000"
+# aws_region     = "ap-south-1"
+# gcp_region     = "asia-south1"
+# azure_location = "centralindia"
